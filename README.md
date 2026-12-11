@@ -22,85 +22,85 @@ Testing the webserver.
 
 # PROGRAM:
 ```
-from http.server import BaseHTTPRequestHandler, HTTPServer
-content='''
+
+<!DOCTYPE html>
 <html>
 <head>
-    <title>TIMETABLE</title>
+    <title>Laptop Configuration</title>
     <style>
-        table,tr,th,td,text{
-            border:3px solid rgb(28, 158, 165);
-            border-collapse:collapse;
-            color: red;
-            text-align:center;
-            padding: 10px;
-            margin-left: auto;
-            margin-right: auto;
-            margin-top: 50px;
-            }
+        body {
+            font-family: Arial;
+            background-color: #eef2f7;
+            text-align: center;
+        }
+
+        h1 {
+            color: darkblue;
+        }
+
+        table {
+            margin: auto;
+            border-collapse: collapse;
+            width: 60%;
+            background-color: white;
+        }
+
+        th, td {
+            border: 1px solid black;
+            padding: 12px;
+        }
+
+        th {
+            background-color: lightblue;
+        }
     </style>
 </head>
+
 <body>
- <h1>TIMETABLE</h1>
-<table>
-    <tr>
-        <th>Time</th>
-        <th>Monday</th>
-        <th>Tuesday</th>
-        <th>Wednesday</th>
-        <th>Thursday</th>
-        <th>Friday</th>
-        <th>Saturday</th>
-    </tr>
 
-<tr>
-        <td>8:00 - 9:30 AM</td>
-        <td>Web Application</td>
-        <td>Web Application</td>
-        <td>Calculus and Matrix Algebra</td>
-        <td>Computer Architect</td>
-        <td>Python Programming</td>
-        <td>Cyber Law and Compliance</td>
-    </tr>
+    <h1>Laptop Configuration Details</h1>
 
-<tr>
-        <td>9:45 AM - 11:15 AM</td>
-        <td>Python Programming</td>
-        <td>Computer Architect</td>
-        <td>Free slot</td>
-        <td>Japanese N5</td>
-        <td>Free slot</td>
-        <td>Career Development</td>
-    </tr>
-    <tr>
-        <td>11:15 - 1:15 PM</td>
-        <td colspan="6">Lunch Break</td>
-    </tr>
+    <h3>Name:K C Sharath</h3>
+    <h3>Register Number: 26010717</h3>
 
-<tr>
-        <td>1:15 -2:45 PM</td>
-        <td>Free slot</td>
-        <td>Calculus and Matrix Algebra</td>
-        <td>Free slot</td>
-        <td>Cyber Law and Compliance</td>
-        <td>Free slot</td>
-        <td>Web Application</td>
-    </tr>
+    <table>
+        <tr>
+            <th>Component</th>
+            <th>Configuration</th>
+        </tr>
 
-<tr>
-        <td>3:00 - 4:30 PM</td>
-        <td>Free slot</td>
-        <td>Python Programming</td>
-        <td>Free slot</td>
-        <td>Free slot</td>
-        <td>Free slot</td>
-        <td>Japanese N5</td>
-    </tr>
-</table>
+        <tr>
+            <td>Processor</td>
+            <td>Intel Core 5 210H</td>
+        </tr>
+
+        <tr>
+            <td>RAM</td>
+            <td>16 GB</td>
+        </tr>
+
+        <tr>
+            <td>Graphics</td>
+            <td>Intel UHD Graphics</td>
+        </tr>
+
+        <tr>
+            <td>Operating System</td>
+            <td>Windows 11</td>
+        </tr>
+
+        <tr>
+            <td>Architecture</td>
+            <td>64-bit</td>
+        </tr>
+
+    </table>
 
 </body>
 </html>
 
+
+'''
 class MyServer(BaseHTTPRequestHandler):
     def do_GET(self):
         print("Get request received")
@@ -115,8 +115,8 @@ httpd.serve_forever()
 
 ```
 # OUTPUT:
-![alt text](<Screenshot 2026-11-19 134214.png>)
+![alt text](<Screenshot 2026-12-11 134221.png>)
 
-![alt text](<Screenshot 2026-11-19 134214.png>)
+![alt text](<Screenshot 2026-12-11 134311.png>)
 # RESULT:
 The program for implementing simple webserver is executed successfully.
